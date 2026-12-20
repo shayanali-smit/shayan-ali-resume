@@ -1,0 +1,186 @@
+/* Basic Reset & Box Model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Main A4-like Container */
+.resume-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styling with Flexbox */
+.resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.header-left h1 {
+    font-size: 2.2rem;
+    color: #1a252f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: #0077b6;
+    font-weight: 600;
+}
+
+.header-right {
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+.header-right a {
+    color: #0077b6;
+    text-decoration: none;
+}
+
+.header-right a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #0077b6;
+    margin-bottom: 25px;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 1.3rem;
+    color: #1a252f;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+/* Skills Badges using Flexbox */
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Projects */
+.project-item {
+    margin-bottom: 15px;
+}
+
+.project-item h3 {
+    font-size: 1.1rem;
+    color: #222;
+}
+
+.tech-used {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+/* Education Table */
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.edu-table th, .edu-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.edu-table th {
+    background-color: #1a252f;
+    color: #ffffff;
+}
+
+.edu-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Footer */
+.resume-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    .resume-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .header-right {
+        text-align: left;
+        margin-top: 10px;
+    }
+}
+
+/* Print Styling (Jab aap Ctrl + P daba kar PDF banayenge) */
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+    .resume-container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+    }
+}
+/* Header Left (Image + Name Flexbox) */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px; /* Photo aur naam ke darmiyan fasla */
+}
+
+/* Profile Picture Styling */
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; /* Photo ko gol karne ke liye */
+    object-fit: cover;  /* Taake photo stretch ya kharab na ho */
+    border: 3px solid #0077b6;
+}
